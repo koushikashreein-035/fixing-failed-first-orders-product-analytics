@@ -1,0 +1,11 @@
+order_id,payment_method,payment_status
+101,UPI,failed
+102,Card,success
+103,UPI,failed
+104,UPI,failed
+105,Card,success
+106,UPI,failed
+107,Card,success
+108,UPI,failed
+109,Card,success
+110,UPI,failed

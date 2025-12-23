@@ -1,0 +1,11 @@
+order_id,user_id,order_status,failure_reason,is_first_order
+101,1,failed,payment,yes
+102,2,success,,yes
+103,3,failed,restaurant_closed,yes
+104,4,failed,payment,yes
+105,5,success,,yes
+106,6,failed,payment,yes
+107,7,success,,yes
+108,8,failed,payment,yes
+109,9,success,,yes
+110,10,failed,restaurant_closed,yes
